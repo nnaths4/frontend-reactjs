@@ -1,0 +1,21 @@
+/* ESTILOS GLOBALES */
+
+html, body {
+  height: 100%;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Variable de altura de barra */
+:root {
+  --navbar-height: 70px;
+}
+
+/* Ajuste global para compensar el header fijo */
+main {
+  padding-top: var(--navbar-height);
+  text-align: center;
+}
+

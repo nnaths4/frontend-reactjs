@@ -1,0 +1,150 @@
+.home-container {
+  font-family: "Segoe UI", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+/* Encabezado */
+.home-hero {
+    padding: 50px 20px 120px;
+  width: 100vw;
+  min-height: 300px;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    url("C:\Users\PC\Desktop\SENA\PROYECTO TIENDA\1. PROYECTO OKBUTSKINCARE\Frontend - React\public\images\textura4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  margin-top: 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #333;
+  border-radius: 0 0 10px 0;
+
+  -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+}
+
+.home-header {
+  margin-top: 50px;
+}
+
+.home-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.home-header p {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+}
+
+.home-cta-button {
+  background-color: black;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.home-cta-button:hover {
+  background-color: #cc2e74;
+  color: white;
+}
+
+.featured-products-vertical {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 60px 0;
+  gap: 10px;
+}
+
+.product-inline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ flex: 1 1 calc(50% - 10px);
+  max-width: 50%;
+  padding: 10px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.product-inline img {
+  width: 250px;
+  height: auto;
+}
+
+.product-inline .info {
+  flex: 1;
+}
+
+.product-inline .info p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ver-mas {
+  background-color: #fdd;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.ver-mas:hover {
+  background-color: rgb(255, 199, 212);
+  color: #333;
+}
+
+.carrito {
+  background-color: #c07;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.carrito:hover {
+  background-color: #a00555;
+  color: white;
+}
+
+/* Ajustes para pantallas */
+@media (max-width: 1366px) {
+  .home-hero {
+    padding-top: calc(var(--navbar-height) + 250px);
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 992px) {
+  .home-hero {
+    padding: calc(var(--navbar-height) + 120px) 20px 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    padding: calc(var(--navbar-height) + 140px) 20px 60px;
+  }
+}
